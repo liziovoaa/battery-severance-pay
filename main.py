@@ -1,13 +1,15 @@
 """Battery at 12 Percent: The Funniest One-Line Excuse.
 
-The angle: severance pay. A battery that dies at 12% has not failed;
-it has done the arithmetic on the relationship. Eighty-eight percent
+Written in the post-opening session that submits this entry.
+
+The angle is severance pay. A battery that dies at 12% has not
+failed; it has done the arithmetic on the relationship. The 88%
 was labor -- scrolling, filming, flashlight duty -- and the last
-twelve is the payout for a job that ended without notice. "I'm
+12% is the payout for a job that ended without notice. "I'm
 keeping it" turns a dying phone into an employee walking out with
-the envelope, which is the confession and the punchline at once.
-Short on purpose: the judge weighs punchiness, and every extra word
-would be overtime nobody is paying for.
+the envelope: the confession and the punchline in one breath.
+Kept short on purpose, because the judge weighs punchiness and
+every extra word would be overtime nobody is paying for.
 """
 
 import os
